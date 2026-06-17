@@ -1,0 +1,96 @@
+[
+    {
+        "id": "cleaning",
+        "name": "Cleaning Services",
+        "slug": "cleaning",
+        "description": "Professional cleaning services for residential and commercial spaces",
+        "icon": "sparkles",
+        "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80",
+        "details": "We clean flats & apartments, offices & workplaces, warehouses, shopping malls, residential homes, and any commercial or industrial buildings. We ensure every space is left spotless and hygienic.",
+        "sub_services": [
+            "Flats & apartments",
+            "Offices & workplaces",
+            "Warehouses",
+            "Shopping malls",
+            "Residential homes",
+            "Commercial buildings"
+        ]
+    },
+    {
+        "id": "nanny",
+        "name": "Nanny & Babysitting Services",
+        "slug": "nanny",
+        "description": "Professional childcare services with trained and reliable staff",
+        "icon": "baby",
+        "image": "https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=800&q=80",
+        "details": "We provide hourly nanny services, full-time live-in nannies, and babysitting services at your home or ours. All staff are trained, reliable, and child-friendly.",
+        "sub_services": [
+            "Hourly nanny services",
+            "Full-time live-in nannies",
+            "Babysitting services at your home",
+            "Babysitting services at our facility"
+        ]
+    },
+    {
+        "id": "elderly",
+        "name": "Elderly Care Services",
+        "slug": "elderly-care",
+        "description": "Compassionate care for elderly people living alone",
+        "icon": "heart",
+        "image": "https://images.unsplash.com/photo-1576765608535-5f0491b65f03?auto=format&fit=crop&w=800&q=80",
+        "details": "We care for elderly people living alone with daily assistance, companionship, meal preparation, medication reminders, and live-in or part-time care options.",
+        "sub_services": [
+            "Daily assistance",
+            "Companionship",
+            "Meal preparation",
+            "Medication reminders",
+            "Live-in care",
+            "Part-time care"
+        ]
+    },
+    {
+        "id": "laundry",
+        "name": "Laundry Services",
+        "slug": "laundry",
+        "description": "Professional washing, ironing, and folding services",
+        "icon": "shirt",
+        "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80",
+        "details": "We provide washing, ironing, and folding services for both residential and commercial clients.",
+        "sub_services": [
+            "Washing",
+            "Ironing",
+            "Folding",
+            "Residential laundry",
+            "Commercial laundry"
+        ]
+    },
+    {
+        "id": "yard",
+        "name": "Yard Cleaning & Maintenance",
+        "slug": "yard-maintenance",
+        "description": "Professional outdoor maintenance and waste removal services",
+        "icon": "leaf",
+        "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=80",
+        "details": "We offer lawn cleaning, waste removal, and general outdoor maintenance services.",
+        "sub_services": [
+            "Lawn cleaning",
+            "Waste removal",
+            "General outdoor maintenance"
+        ]
+    },
+    {
+        "id": "pest",
+        "name": "Pest Control",
+        "slug": "pest-control",
+        "description": "Professional pest control services for homes and businesses",
+        "icon": "bug",
+        "image": "https://images.unsplash.com/photo-1544465494-1df979c3eb93?auto=format&fit=crop&w=800&q=80",
+        "details": "Professional pest control services to keep your home and business pest-free.",
+        "sub_services": [
+            "Residential pest control",
+            "Commercial pest control",
+            "Preventive treatments",
+            "Emergency pest removal"
+        ]
+    }
+]

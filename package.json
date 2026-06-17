@@ -1,0 +1,13 @@
+{
+  "name": "gift-prime-conversion",
+  "version": "1.0.0",
+  "description": "Gift Prime Conversion - Professional Cleaning and Care Services Website",
+  "main": "public/index.php",
+  "scripts": {
+    "dev": "php -S localhost:8000 -t public",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["cleaning", "services", "mpumalanga"],
+  "author": "Takalani Masubi Technologies",
+  "license": "MIT"
+}

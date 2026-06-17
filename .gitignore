@@ -1,0 +1,25 @@
+# Vendor
+vendor/
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# Storage
+storage/logs/*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+storage/cache/
+storage/framework/
